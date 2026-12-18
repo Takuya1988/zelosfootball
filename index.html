@@ -3756,6 +3756,25 @@ table.lt tbody tr.lt-us td { color: #1a1a1a !important; }
 /* 本文の背景 */
 body, .page { background: #ffffff !important; }
 
+
+/* ===== 選手リスト更新中のお知らせ（メンバー確定後はこのブロックごと消してOK） ===== */
+#page-players .tm-updating {
+  margin: 0 0 56px;
+  padding: 30px 32px;
+  background: #f5f5f5;
+  border-left: 4px solid var(--gold);
+}
+#page-players .tm-updating .tu-kicker {
+  font-size: 11px; letter-spacing: .18em; color: #8a7400; font-weight: 700; margin-bottom: 12px;
+}
+#page-players .tm-updating .tu-title {
+  font-size: 20px; font-weight: 700; line-height: 1.5; color: #1a1a1a; margin-bottom: 10px;
+}
+#page-players .tm-updating .tu-text { font-size: 14px; line-height: 1.9; color: #555; }
+@media (max-width: 640px) {
+  #page-players .tm-updating { padding: 22px 20px; margin-bottom: 36px; }
+  #page-players .tm-updating .tu-title { font-size: 17px; }
+}
 </style>
 </head>
 <body>
@@ -4285,9 +4304,9 @@ body, .page { background: #ffffff !important; }
       <span class="jp" data-ja="選手・スタッフ一覧" data-en="SQUAD &amp; CLUB STAFF">選手・スタッフ一覧</span>
     </h2>
     <div class="tm-hero-meta">
-      <div><strong>0</strong><span data-ja="登録選手" data-en="SQUAD MEMBERS">登録選手</span></div>
-      <div><strong>0</strong><span data-ja="スタッフ" data-en="STAFF">スタッフ</span></div>
-      <div><strong>0</strong><span data-ja="国籍" data-en="NATIONS">国籍</span></div>
+      <div><strong>–</strong><span data-ja="登録選手" data-en="SQUAD MEMBERS">登録選手</span></div>
+      <div><strong>–</strong><span data-ja="スタッフ" data-en="STAFF">スタッフ</span></div>
+      <div><strong>–</strong><span data-ja="国籍" data-en="NATIONS">国籍</span></div>
     </div>
   </div>
 </div>
@@ -4303,6 +4322,11 @@ body, .page { background: #ffffff !important; }
 </div>
 
 <div class="tm-main">
+  <div class="tm-updating">
+    <div class="tu-kicker" data-ja="UPDATING / 更新中" data-en="UPDATING">UPDATING / 更新中</div>
+    <div class="tu-title" data-ja="後期リーグに向けて、選手リストを更新しています" data-en="The squad list is being updated ahead of the second half of the season">後期リーグに向けて、選手リストを更新しています</div>
+    <div class="tu-text" data-ja="移籍・新加入の手続きが進行中のため、現在メンバーの掲載を見合わせています。登録が確定し次第、このページで公開します。" data-en="Transfers and new signings are still being completed, so the squad is not listed at the moment. The registered squad will be published here as soon as it is confirmed.">移籍・新加入の手続きが進行中のため、現在メンバーの掲載を見合わせています。登録が確定し次第、このページで公開します。</div>
+  </div>
   <section id="tm-gk">
     <div class="tm-section-heading">
       <div class="tm-pos-code">GK</div>
